@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextStep SA • Uni, TVET & Online Course Matcher</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hero-banner">
+    <div class="container">
+      <div class="top-bar">
+        <div class="badge-pill">🇿🇦 Built for SA Learners • Auto-Saved</div>
+        <button id="theme-toggle" class="theme-btn" title="Toggle Dark Mode">🌙 Dark Mode</button>
+      </div>
+      <h1>NextStep <span class="accent">SA</span></h1>
+      <p>Slide your marks to simulate your Matric results and discover matching universities, TVET colleges, and online degrees in real time.</p>
+    </div>
+  </div>
+
+  <div class="container main-content">
+    <section class="score-bar">
+      <div class="score-box">
+        <span>Standard APS (No LO)</span>
+        <strong id="standard-aps">0</strong>
+      </div>
+      <div class="score-box">
+        <span>Wits APS (Incl. LO)</span>
+        <strong id="wits-aps">0</strong>
+      </div>
+      <div class="score-box">
+        <span>UCT FPS Score</span>
+        <strong id="uct-fps">0</strong>
+      </div>
+      <div class="score-box highlight-box">
+        <span>Matric Pass Level</span>
+        <strong id="pass-level">-</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>1. Your Subjects & "What-If" Sliders</h2>
+        <div class="btn-group">
+          <button id="add-sub-btn" class="secondary-btn">+ Add 8th Subject</button>
+          <button id="reset-btn" class="secondary-btn" title="Reset marks">↺ Reset</button>
+        </div>
+      </div>
+      <div id="subjects-container"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>2. Your Pathways (<span id="match-count">0</span> Unlocked)</h2>
+        <button id="whatsapp-btn" class="whatsapp-btn">📲 Share to WhatsApp</button>
+      </div>
+
+      <div class="controls-row">
+        <input type="text" id="search-input" class="search-box" placeholder="🔍 Search course or uni (e.g. Law, Nursing, UNISA, UFS)...">
+        <select id="type-filter" class="type-select">
+          <option value="all">All Institution Types</option>
+          <option value="university">🏛️ Universities</option>
+          <option value="tvet">🛠️ TVET Colleges</option>
+          <option value="online">💻 Online & Distance</option>
+        </select>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-filter="all">All Matches</button>
+        <button class="tab-btn" data-filter="unlocked">🟢 Unlocked Only</button>
+        <button class="tab-btn" data-filter="locked">🔒 Almost There</button>
+      </div>
+
+      <div id="results-container"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
